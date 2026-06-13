@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        //1. Write a program to check if a number is positive, negative, or zero using if–else.
+
+        num = -1
+
+        if (num == 0) {
+            console.log(`the num ${num} is equal to 0`);
+        } else if (num >= 0) {
+            console.log(`the num ${num} is positive`);
+        } else {
+            console.log(`the num ${num} is negative`);
+        }
+
+        //2. find the maximum of two numbers.
+
+        num1 = 4
+        num2 = 9
+
+        if (num1 > num2) {
+            console.log(`the num1 "${num1}" is the max`);
+        } else {
+            console.log(`the num2 "${num2}" is the max`);
+
+        }
+
+        // find the maximum of two numbers with different type of printing.
+
+        num1 = 4
+        num2 = 9
+
+        if (num1 > num2) {
+            console.log("the max number is :" + num1);
+        } else {
+            console.log("the max number is :" + num2);
+
+        }
+
+        //3. Check if a number is even or odd using the modulus operator.
+
+        num = 4
+
+        if (num % 2 == 0) {
+            console.log("the given number : " + num + " is even number");
+        } else {
+            console.log("the given number : " + num + " is odd number");
+
+        }
+
+        //4. Compare two numbers and print whether they are equal or not equal using == and !=
+
+        // using ==
+
+        num1 = 1
+        num2 = 2
+
+        if (num1 == num2) {
+            console.log("the given numbers " + num1 + " and " + num2 + " are equal");
+
+        } else {
+            console.log("the given numbers " + num1 + " and " + num2 + " are not  equal");
+        }
+
+        // using !=
+
+        num1 = 2
+        num2 = 2
+
+        if (num1 != num2) {
+            console.log("the given numbers " + num1 + " and " + num2 + " are not equal");
+
+        } else {
+            console.log("the given numbers " + num1 + " and " + num2 + " are equal");
+        }
+
+        //5. Determine if a number is divisible by 5 and 11 using logical operators.
+
+        num = 1
+
+        if ((num % 5 == 0) && (num % 11 == 0)) {
+            console.log("the given number " + num + ` is divisible by both "5" and "11"`);
+        } else {
+            console.log("the given number " + num + ` is not divisible by both "5" and "11"`);
+        }
+
+        //6. Use && and || to check if a number lies between 10 and 50.
+
+        // Use && to check if a number lies between 10 and 50.
+
+        num = 1
+
+        if ((num > 10) && (num < 50)) {
+            console.log("the given number " + num + ` lies between "10" and "50"`);
+        } else {
+            console.log("the given number " + num + ` is not lies between "10" and "50"`);
+        }
+
+        // Use || to check if a number lies between 10 and 50.
+
+        num = 11
+
+        if (!(num < 10) || (num > 50)) {
+            console.log("the given number " + num + ` lies between "10" and "50"`);
+        } else {
+            console.log("the given number " + num + ` is not lies between "10" and "50"`);
+        }
+
+        //8. Use the assignment operators (+=, -=, *=, /=) to update a variable and print results.
+
+        a = 5
+        console.log(`initial value of "a" is : ` + a);
+        b = a += 1
+        console.log(`after "b = a += 1" the result of "b" is : ` + b);
+        c = a -= 1
+        console.log(`after "c = a -= 1" the result of "c" is : ` + c);
+        d = a *= 2
+        console.log(`after "d = a *= 2" the result of "d" is : ` + d);
+        e = a /= 2
+        console.log(`after "e = a /= 2" the result of "e" is : ` + e);
+
+        //9. Check if a year is a leap year using nested if–else.
+
+        num = 4
+
+        if (num % 4 == 0 && num > 0) {
+            if (num % 100 == 0) {
+                if (num % 400 == 0) {
+                    console.log("the given year is a leap year");
+
+                } else {
+                    console.log("the given year is not a leap year");
+
+                }
+            } else {
+                console.log("the given year is not a leap year");
+
+            }
+        } else {
+            console.log("the given year is not a leap year");
+
+        }
+
+        //11. Write a program to find the largest of three numbers using if–else ladder.
+
+        a = 22;
+        b = 44;
+        c = 55;
+
+        if (a < 0 || b < 0 || c < 0) {
+
+            if (a < 0 && b < 0 && c < 0) {
+                console.log("Notice: all are negative numbers.");
+            }
+
+            else if (a < 0 && b < 0) {
+                console.log("Notice: a and b are negative numbers.");
+            }
+
+            else if (b < 0 && c < 0) {
+                console.log("Notice: b and c are negative numbers.");
+            }
+
+            else if (a < 0 && c < 0) {
+                console.log("Notice: a and c are negative numbers.");
+            }
+
+            else if (a < 0) {
+                console.log("Notice: There is a negative number present at a .");
+            }
+
+            else if (b < 0) {
+                console.log("Notice: There is a negative number present at b .");
+            }
+
+            else if (c < 0) {
+                console.log("Notice: There is a negative number present at c.");
+            }
+
+
+        } else if ((a == b) && (b == c) && (c == a)) {
+
+            console.log("a & b & c all are equal");
+
+        } else if (a >= b && a >= c) {
+            if ((a > b) && (a > c)) {
+                console.log("a is greater");
+            }
+
+            else if (a == b) {
+                console.log("a & b is equal and both are grater than c");
+            }
+
+            else if (a == c) {
+                console.log("a & c is equal and both are grater than b");
+            }
+
+        } else if (b >= a && b >= c) {
+            if ((b > a) && (b > c)) {
+                console.log("b is greater");
+            }
+
+            else if (b == a) {
+                console.log("a & b is equal and both are grater than c");
+            }
+
+            else if (b == c) {
+                console.log("b & c is equal and both are grater than a");
+            }
+
+        } else if (c >= a && c >= b) {
+            if ((c > a) && (c > b)) {
+                console.log("c is greater");
+            }
+
+            else if (c == a) {
+                console.log("a & c is equal and both are grater than b");
+            }
+
+            else if (c == b) {
+                console.log("b & c is equal and both are grater than a");
+            }
+        }
+
+        //12. Use logical operators to check if a number is multiple of both 3 and 7.
+
+        num = 42
+
+        if ((num % 3 == 0) && (num % 7 == 0)) {
+            console.log("the given number is multiple of both 3 and 7");
+
+        } else {
+            console.log("the given number is not multiple of both 3 and 7");
+        }
+
+        //14. Check if a number is within range 100–200 or outside using && and ||.
+
+        num = 100
+
+        if ((num >= 100) && (num <= 200)) {
+            console.log("the given number " + num + ` is within range  "100" and "200"`);
+        } else {
+            console.log("the given number " + num + ` is not within range "100" and "200"`);
+        }
+
+        // Use || to check if a number lies between 100 and 200.
+
+        num = 99
+
+        if (!(num < 100) || (num > 200)) {
+            console.log("the given number " + num + ` is within range "100" and "200"`);
+        } else {
+            console.log("the given number " + num + ` is not within range "100" and "200"`);
+        }
+
+        // 15. Use relational operators to compare two variables and print which one is greater.
+
+        a = 1
+        b = 2
+
+        if (a > b) {
+            console.log("priting", a, "is greater");
+        } else if (b > a) {
+            console.log("printing", b, "is greater");
+
+        } else {
+            console.log("both numbers are equal");
+
+        }
+
+        // Write a program to determine if a number is positive and even, positive and odd, or negative.
+
+        num = 2
+
+        if (num > 0) {
+            if (num % 2 == 0) {
+                console.log(" the given number is positive and even");
+
+            } else {
+                console.log(" the given number is positive and odd");
+
+            }
+        } else if (num == 0) {
+            console.log("the given number is 0");
+
+        } else {
+            console.log("the given number is negative");
+
+        }
+
+        //17. Use the ternary operator to assign grades based on marks.
+
+        num = 90
+
+        result = (num >= 90) ? "your grade is a" : (num >= 80) ? "your grade is b" : (num >= 70) ? "your grade is c" : (num >= 50) ? "your grade is d" : "you are failed go home";
+
+        console.log(result);
+
+        // 18. Check if a number is divisible by 2 or 3 but not both.
+
+        num = 6
+
+        if ((num % 2 == 0) && (num % 3 == 0)) {
+            console.log("THE given number is divisible by both 2 and 3");
+
+        } else if ((num % 2 == 0) && (num % 3 != 0)) {
+            console.log("the given number is divisible by 2 and not divisible by 3");
+
+        } else if ((num % 3 == 0) && (num % 2 != 0)) {
+            console.log("the given number is divisible by 3 and not divisible by 2");
+
+        }
+
+        // 19. Write a program to find the absolute value of a number using if–else.
+
+        num = -10
+
+        if (num < 0) {
+            num = num * -1
+        }
+
+        console.log(" the absolute value of your given number is", num);
+
+        // 20. Use logical operators to verify if a number is not between 10 and 20.
+
+        num = 21
+
+        if ((num > 10) && (num < 20)) {
+            console.log("printing that your number is between 10 and 20");
+
+        } else {
+            console.log("printing that your number is not between 10 and 20");
+        }
+
+        //21. Write a program to check if three sides can form a triangle using relational operators.
+
+        a = 1
+        b = 2
+        c = 3
+
+        if ((a + b > c) && (b + c > a) && (a + c > b)) {
+            console.log("the given three numbers can form a triangle");
+
+        } else {
+            console.log("the given three numbers cannot form a triangle");
+        }
+
+        //22. Use nested if–else to determine if a number is positive, negative, or zero, and also check if it’s even or odd.
+
+        num = -1
+
+        if (num > 0) {
+            if (num % 2 == 0) {
+                console.log("the given number is positive and even");
+
+            } else {
+                console.log("the given number is positive and odd");
+            }
+        } else if (num == 0) {
+            console.log("the given number is 0");
+
+        } else if (num < 0) {
+            if (num % 2 == 0) {
+                console.log("the given number is negative and even");
+
+            } else {
+                console.log("the given number is negative and odd");
+            }
+        }
+
+        // 23. Create a grading system using else-if ladder: A, B, C, D, F based on score ranges.
+
+        num = 70
+
+        if (num >= 90) {
+            console.log("your grade is A");
+
+        } else if (num >= 80) {
+            console.log("your grade is B");
+
+        } else if (num >= 70) {
+            console.log("your grade is C");
+
+        } else if (num >= 60) {
+            console.log("your grade is D");
+
+        } else {
+            console.log("you are failed go home");
+
+        }
+
+        // 24. Use logical operators to check if a number is prime or composite (without loops, assume small fixed values).
+
+        num = 121
+
+        if (num <= 1) {
+            console.log(`${num} is neither prime nor composite.`);
+        }
+        else if (num == 2 || num == 3 || num == 5 || num == 7) {
+            console.log(`${num} is a prime number.`);
+        }
+        else if (num % 2 == 0 || num % 3 == 0 || num % 5 == 0 || num % 7 == 0) {
+            console.log(`${num} is a composite number.`);
+        }
+        else {
+            console.log(`${num} is a prime number.`);
+        }
+
+        // 26. Use ! (NOT operator) to invert a boolean condition and explain the output.
+
+        let isLoggedIn = false;
+
+        if (!isLoggedIn) {
+            console.log("Access denied. Please log in.");
+        }
+
+        //27. Write a program to check if a number is multiple of 4 but not of 8.
+
+        num = 7
+
+        if ((num % 4 == 0) && (num % 8 != 0)) {
+            console.log("your number fits the condition multiple of 4 but not of 8.");
+
+        } else {
+            console.log("your number doesn't fit the condition.");
+        }
+
+        //28. Use nested if–else to determine if a number is divisible by both 2 and 5, only 2, only 5, or neither.
+
+        num = 10
+
+        if ((num % 2 == 0) || (num % 5 == 0)) {
+            if ((num % 2 == 0) && (num % 5 == 0)) {
+                console.log("the given number is divisible by both 2 and 5");
+
+            } else if (num % 2 == 0) {
+                console.log("the given number is only divisible by 2");
+
+            } else if (num % 5 == 0) {
+                console.log("the given number is only divisible by 5");
+
+            }
+        } else {
+            console.log("the given number is neither nor divisible by 2 and 5");
+
+        }
+
+        //29. Write a program to check if a number is within 1–100, 101–500, or above 500 using else-if ladder.
+
+        num = 1000
+
+        if (num > 0) {
+            if ((num >= 1) && (num <= 100)) {
+                console.log("the given number is with in the range of 1 - 100");
+
+            } else if ((num >= 101) && (num <= 500)) {
+                console.log("the given number is with in the range of 101 - 500");
+
+            } else {
+                console.log("the given number is greater than 500");
+
+            }
+        } else {
+            console.log("the given number is 0 or negative number");
+
+        }
+
+        //30. Use arithmetic and logical operators to verify if (a + b) > (c * d) and print the result.
+
+        a = 10
+        b = 20
+        c = 1
+        d = 2
+
+        if ((a + b) > (c * d)) {
+            console.log("your condition is true");
+
+        } else {
+            console.log("your condition is false");
+
+        }
+
+        //31. Write a program using if–else ladder to simulate a simple calculator (only +, -, *, /, %).
+
+        num1 = 2
+        num2 = 2
+        opt = "%"
+
+        if (opt == "+") {
+            console.log(`result : ${num1} + ${num2} = ${num1 + num2}`);
+
+        } else if (opt == "-") {
+            console.log(`result : ${num1} - ${num2} = ${num1 - num2}`);
+
+        } else if (opt == "*") {
+            console.log(`result : ${num1} * ${num2} = ${num1 * num2}`);
+
+        } else if (opt == "/") {
+            console.log(`result : ${num1} / ${num2} = ${num1 / num2}`);
+
+        } else if (opt == "%") {
+            console.log(`result : ${num1} % ${num2} = ${num1 % num2}`);
+
+        }
+
+        //33. Create a program that checks if a number is divisible by 2, 3, and 5 simultaneously, and prints a custom message.
+
+        num = 30
+
+        if ((num % 2 == 0) && (num % 3 == 0) && (num % 5 == 0)) {
+            console.log("the given number is divisible by 2,3,5 simultaneously");
+
+        } else {
+            console.log("your number doesn't meet the condition");
+
+        }
+
+        //34. Use logical operators to validate if a number satisfies (num > 50 && num < 100) || (num > 200 && num < 300).
+
+        num = 99
+
+        if ((num > 50 && num < 100) || (num > 200 && num < 300)) {
+            console.log("your number satisfies the condition");
+
+        } else {
+            console.log("your number doesn't satisfy the condition");
+
+        }
+
+        //35. Write a program to check if a number is greater than 100, less than 0, or between 0 and 100, and print messages accordingly.
+
+        num = 1
+
+        if (num < 0) {
+            console.log("your number is less than 0");
+        } else if (num >= 0 && num <= 100) {
+            console.log("your number lies between 0 and 100");
+        } else {
+            console.log("your number is greater than 100");
+        }
+
+        //36. Use nested if–else to simulate a traffic light system based on color input (red, yellow, green).
+
+        light = "yellow";
+
+        if (light == "red") {
+            console.log("STOP! The light is red.");
+
+        } else {
+            if (light == "yellow") {
+                console.log("SLOW DOWN! The light is yellow.");
+
+            } else {
+                if (light == "green") {
+                    console.log("GO! The light is green.");
+
+                } else {
+                    console.log("ERROR: Invalid traffic light color!");
+
+                }
+            }
+        }
+
+        // 37. Write a program to check if a number is divisible by both 2 and 3, but not by 5.
+
+        num = 6
+
+        if (num >= 0) {
+
+            if ((num % 2 == 0) && (num % 3 == 0) && (num % 5 == 0)) {
+                console.log("the number is divisible by 2 and 3 and 5.");
+
+            } else if ((num % 2 == 0) && (num % 3 == 0) && (num % 5 != 0)) {
+                console.log("the number is divisible by both 2 and 3, but not by 5.");
+
+            } else {
+                console.log("your number doesnot matches the conditon");
+
+            }
+        } else {
+            console.log("your number is negative number");
+
+        }
+
+        //38. Use logical operators to verify if (a > b && b > c) or (a < b && b < c) and print “ascending” or “descending”.
+
+        a = 1
+        b = 2
+        c = 3
+
+        if (a > b && b > c) {
+            console.log("descending");
+
+        } else if (a < b && b < c) {
+            console.log("ascending");
+
+        } else {
+            console.log("your given numberes doent matches the criteria");
+
+        }
+
+        //39. Write a program using if–else ladder to determine salary hike percentage based on performance rating (1–5).
+
+        rating = 5
+
+        if (rating >= 0) {
+
+            if (rating == 5) {
+                console.log("your hike is 100%");
+
+            } else if (rating == 4) {
+                console.log("your hike is 80%");
+
+            } else if (rating == 3) {
+                console.log("your hike is 60%");
+
+            } else if (rating == 2) {
+                console.log("your hike is 40%");
+
+            } else if (rating == 1) {
+                console.log("your hike is 10%");
+
+            } else if (rating == 0) {
+                console.log("your hike is 0%");
+
+            } else {
+                console.log("please enter the valid rating");
+
+            }
+        } else {
+            console.log("please enter the valid rating");
+
+        }
+
+        //40. Create a program that uses multiple operators to check if a number is within range, even, positive, and divisible by 3 — all in one conditional statement.
+
+        num = 6
+
+        if (((num >= 1) && (num <= 100) && (num % 2 == 0) && (num % 3 == 0))) {
+            console.log(" the given number is within range, even, positive, and divisible by 3");
+
+        } else {
+            console.log("your given number is out of condition");
+
+        }
+
+
+    </script>
+
+</body>
+
+</html>
